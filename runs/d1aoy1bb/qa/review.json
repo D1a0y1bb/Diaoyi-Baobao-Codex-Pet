@@ -1,0 +1,962 @@
+{
+  "ok": true,
+  "frames_root": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames",
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "idle",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/idle/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22596,
+          "bbox": [
+            22,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 207
+        },
+        {
+          "index": 1,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/idle/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22795,
+          "bbox": [
+            22,
+            5,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 189
+        },
+        {
+          "index": 2,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/idle/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22658,
+          "bbox": [
+            22,
+            5,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 183
+        },
+        {
+          "index": 3,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/idle/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22870,
+          "bbox": [
+            21,
+            5,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 228
+        },
+        {
+          "index": 4,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/idle/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22566,
+          "bbox": [
+            22,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 195
+        },
+        {
+          "index": 5,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/idle/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22564,
+          "bbox": [
+            22,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 212
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-right/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22403,
+          "bbox": [
+            19,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 234
+        },
+        {
+          "index": 1,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-right/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22598,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 255
+        },
+        {
+          "index": 2,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-right/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21990,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 215
+        },
+        {
+          "index": 3,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-right/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22558,
+          "bbox": [
+            19,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 244
+        },
+        {
+          "index": 4,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-right/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22160,
+          "bbox": [
+            18,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 228
+        },
+        {
+          "index": 5,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-right/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20642,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 227
+        },
+        {
+          "index": 6,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-right/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20293,
+          "bbox": [
+            27,
+            5,
+            164,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 213
+        },
+        {
+          "index": 7,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-right/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22036,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 251
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-left/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22036,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 251
+        },
+        {
+          "index": 1,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-left/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20293,
+          "bbox": [
+            27,
+            5,
+            164,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 213
+        },
+        {
+          "index": 2,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-left/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20642,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 227
+        },
+        {
+          "index": 3,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-left/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22160,
+          "bbox": [
+            18,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 228
+        },
+        {
+          "index": 4,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-left/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22558,
+          "bbox": [
+            19,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 244
+        },
+        {
+          "index": 5,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-left/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21990,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 215
+        },
+        {
+          "index": 6,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-left/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22598,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 255
+        },
+        {
+          "index": 7,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running-left/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22403,
+          "bbox": [
+            19,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 234
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "expected_frames": 4,
+      "actual_frames": 4,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/waving/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22147,
+          "bbox": [
+            24,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 139
+        },
+        {
+          "index": 1,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/waving/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21780,
+          "bbox": [
+            24,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 88
+        },
+        {
+          "index": 2,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/waving/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21160,
+          "bbox": [
+            25,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 141
+        },
+        {
+          "index": 3,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/waving/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22491,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 138
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/jumping/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 27314,
+          "bbox": [
+            5,
+            11,
+            187,
+            197
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 209
+        },
+        {
+          "index": 1,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/jumping/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 27777,
+          "bbox": [
+            7,
+            5,
+            185,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 204
+        },
+        {
+          "index": 2,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/jumping/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 27974,
+          "bbox": [
+            6,
+            5,
+            185,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 191
+        },
+        {
+          "index": 3,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/jumping/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 26530,
+          "bbox": [
+            12,
+            5,
+            180,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 214
+        },
+        {
+          "index": 4,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/jumping/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 26638,
+          "bbox": [
+            11,
+            5,
+            180,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 219
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/failed/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20643,
+          "bbox": [
+            30,
+            5,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 280
+        },
+        {
+          "index": 1,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/failed/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19633,
+          "bbox": [
+            32,
+            5,
+            159,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 239
+        },
+        {
+          "index": 2,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/failed/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22584,
+          "bbox": [
+            25,
+            5,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 300
+        },
+        {
+          "index": 3,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/failed/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 29455,
+          "bbox": [
+            8,
+            5,
+            183,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 463
+        },
+        {
+          "index": 4,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/failed/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15588,
+          "bbox": [
+            5,
+            48,
+            187,
+            159
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 225
+        },
+        {
+          "index": 5,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/failed/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21860,
+          "bbox": [
+            5,
+            27,
+            187,
+            180
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 296
+        },
+        {
+          "index": 6,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/failed/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 25136,
+          "bbox": [
+            19,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 286
+        },
+        {
+          "index": 7,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/failed/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20543,
+          "bbox": [
+            30,
+            5,
+            161,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 286
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/waiting/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22654,
+          "bbox": [
+            21,
+            5,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 158
+        },
+        {
+          "index": 1,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/waiting/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22169,
+          "bbox": [
+            22,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 177
+        },
+        {
+          "index": 2,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/waiting/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21547,
+          "bbox": [
+            25,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 176
+        },
+        {
+          "index": 3,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/waiting/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21781,
+          "bbox": [
+            23,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 208
+        },
+        {
+          "index": 4,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/waiting/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22068,
+          "bbox": [
+            22,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 177
+        },
+        {
+          "index": 5,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/waiting/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21672,
+          "bbox": [
+            24,
+            5,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 174
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 24176,
+          "bbox": [
+            14,
+            5,
+            177,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 173
+        },
+        {
+          "index": 1,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 25043,
+          "bbox": [
+            11,
+            5,
+            180,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 210
+        },
+        {
+          "index": 2,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 23872,
+          "bbox": [
+            16,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 208
+        },
+        {
+          "index": 3,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22010,
+          "bbox": [
+            19,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 201
+        },
+        {
+          "index": 4,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 24596,
+          "bbox": [
+            12,
+            5,
+            179,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 210
+        },
+        {
+          "index": 5,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/running/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22620,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 168
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/review/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22107,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 186
+        },
+        {
+          "index": 1,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/review/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22607,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 186
+        },
+        {
+          "index": 2,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/review/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21731,
+          "bbox": [
+            22,
+            5,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 160
+        },
+        {
+          "index": 3,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/review/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22169,
+          "bbox": [
+            23,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 186
+        },
+        {
+          "index": 4,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/review/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22395,
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 178
+        },
+        {
+          "index": 5,
+          "file": "/Users/d1a0y1bb/Documents/Codex/2026-05-02/hatch-pet-users-d1a0y1bb-codex-skills/runs/d1aoy1bb/frames/review/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22049,
+          "bbox": [
+            23,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 195
+        }
+      ]
+    }
+  ]
+}
